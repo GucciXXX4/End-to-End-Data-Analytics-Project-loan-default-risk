@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model artifacts
+artifacts/
+*.joblib
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
